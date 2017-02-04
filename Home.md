@@ -9,13 +9,9 @@ The Excel interface of Dodoni.net contains a part that can be seen as a high-lev
 #### The logo and project name
 The name _Dodoni_ (also written _Dodona_) goes back to the oracle situated in northwestern Greece of the same name. The shrine of Dodona was regarded as the oldest Hellenic oracle, see (http://en.wikipedia.org/wiki/Dodona). Priestesses and priests in the sacred grove interpreted the rustling of the oak (or beech) leaves to determine the correct actions to be taken. 
 
-<img align="left" src="images/DodoniLogo.jpg"> In addition, the logo of the Dodoni.net project contains a stylized picture of the theater of Dodona which can be interpreted as *C* (for the language C#) as well.
+[[images/DodoniLogo.jpg|alt=The Dodoni.net logo]]
+In addition, the logo of the Dodoni.net project contains a stylized picture of the theater of Dodona which can be interpreted as *C* (for the language C#) as well. I hope you´ll enjoy it. 
 
-
-[[images/DodoniLogo.jpg|alt=The Doni.net logo]]
-In addition, the logo of the Dodoni.net project contains a stylized picture of the theater of Dodona which can be interpreted as *C* (for the language C#) as well.
-
-I hope you´ll enjoy it. 
 _Dear Markus Wendt_
 
 #### General
