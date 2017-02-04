@@ -1,3 +1,1 @@
-[[images/DodoniLogo.jpg]]
-
-#### [[Documentation|Documentation_Main]]
+[[images/DodoniLogo.jpg|Documentation]]
