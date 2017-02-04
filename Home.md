@@ -37,7 +37,7 @@ For the following third-party libraries some functionality is provided (as a .ne
 
 ### Related Projects
 *... for User interface:*
-* [Excel-DNA](exceldna.codeplex.com) is an independent project to integrate .NET into Excel.
+* [Excel-DNA](https://github.com/Excel-DNA/ExcelDna/wiki) is an independent project to integrate .NET into Excel.
 *... for Testing:*
 * [NUnit](http://www.nunit.org) a unit-testing framework for all .Net languages.
 * [NSubstitute](http://nsubstitute.github.io/) a friendly substitute for .NET mocking frameworks.
