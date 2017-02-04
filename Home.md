@@ -15,7 +15,7 @@ In addition, the logo of the Dodoni.net project contains a stylized picture of t
 _Dear Markus Wendt_
 
 #### General
-Dodoni.net is developed using .NET, and users have to install the freely available .NET Framework runtime. One useful by-product of the Dodoni.net project is a high-level extension of the [Excel-DNA library](http://exceldna.codeplex.com) which allowes the development of Excel-AddIns. The complete feature set of Dodoni.net requires external libraries for [BLAS](http://www.netlib.org/blas/), [LAPACK](http://www.netlib.org/lapack/), Random Number Generators, Fast-Fourier-Transformations etc. See [[Documentation|Documentation_Main]] for further information.
+Dodoni.net is developed using .NET, and users have to install the freely available .NET Framework runtime. One useful by-product of the Dodoni.net project is a high-level extension of the [Excel-DNA library](http://exceldna.codeplex.com) which allowes the development of Excel-AddIns. The complete feature set of Dodoni.net requires external libraries for [BLAS](http://www.netlib.org/blas/), [LAPACK](http://www.netlib.org/lapack/), Random Number Generators, Fast-Fourier-Transformations etc. See [[Documentation]] for further information.
 
 * The Dodoni.net runtime is free for all use, and distributed under a permissive open-source license that also allows commercial use.
 
